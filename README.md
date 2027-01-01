@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+# News & Magazine Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive editorial homepage built with React, Bootstrap, and SCSS. It brings news-style sections, article cards, author details, and newsletter content together in a reusable page layout.
+
+## Highlights
+
+- Responsive layout built with Bootstrap's grid and spacing utilities
+- Sports updates and sponsored article sections
+- Article cards with category labels, author details, dates, and optional reading times
+- Newsletter signup section and multi-column footer
+- Cookie consent banner and floating back-to-top control
+- Reusable React components with SCSS styling and Font Awesome icons
+
+## Built With
+
+- React
+- Bootstrap 5
+- Sass (SCSS)
+- Font Awesome
+- Create React App
+
+## Getting Started
+
+From the project directory:
+
+```bash
+npm install
+npm start
+```
+
+The development server opens at [http://localhost:3000](http://localhost:3000).
 
 ## Available Scripts
 
-In the project directory, you can run:
+| Command | Description |
+| --- | --- |
+| `npm start` | Run the app in development mode |
+| `npm test` | Run the test suite |
+| `npm run build` | Create an optimized production build in `build/` |
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```text
+src/
+├── components/ours/   # Shared UI components
+├── db/internal.js     # Local sample content and user data
+├── parts/             # Header, sports, sponsored, story, footer, and cookie sections
+├── scss/              # Shared styles and utilities
+├── App.js             # Page composition
+└── App.scss           # Global styles
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Content Notes
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The page uses local sample data, while article images and profile photos are loaded from remote URLs. Several links are placeholders (`#`) and should be replaced with real destinations before production use.
