@@ -1,0 +1,22 @@
+@import './scss/variables';
+@import './scss/utilities';
+
+body,
+body * {
+    margin: 0;
+    padding: 0;
+    line-height: 100%;
+    box-sizing: border-box;
+    font-family: system-ui;
+    letter-spacing: 0.5px;
+}
+
+.whole {
+    min-height: 100vh !important;
+}
+
+.hide-element {
+    transform: translateY(100%);
+    opacity: 0;
+    pointer-events: none;
+}

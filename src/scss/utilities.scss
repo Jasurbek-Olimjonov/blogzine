@@ -1,0 +1,43 @@
+.bg-light {
+    background-color: white !important;
+}
+
+a:not(.to-up):not(.footer-tag):not(.text-reset) {
+    color: var(--bs-dark) !important;
+    text-decoration: none;
+
+    &:hover {
+        color: var(--bs-primary) !important;
+    }
+}
+
+.form-control::placeholder {
+    font-size: 0.9em;
+    color: var(--bs-secondary-color);
+    font-weight: 400;
+}
+
+.post-images {
+    aspect-ratio: 4/3;
+}
+
+.my-flex-column {
+    display: flex;
+    flex-direction: column;
+    > * {
+        width: fit-content;
+    }
+}
+
+.pointer {
+    width: 0.5em;
+    height: 0.5em;
+}
+
+.cards {
+    aspect-ratio: 4/3;
+
+    .card-images {
+        left: 65%;
+    }
+}

@@ -1,0 +1,23 @@
+$blue:    #2163e8 !default;
+$indigo:  #6610f2 !default;
+$purple:  #6f42c1 !default;
+$pink:    #d63384 !default;
+$red:     #d6293e !default;
+$orange:  #fd7e14 !default;
+$yellow:  #f7c32e !default;
+$green:   #0cbc87 !default;
+$teal:    #20c997 !default;
+$cyan:    #4f9ef8 !default;
+
+$primary-text-emphasis: #2163e8 !default;
+$primary-bg-subtle: #e8effd !default;
+$success-text-emphasis: #0cbc87 !default;
+$success-bg-subtle: #e6f8f3 !default;
+$info-text-emphasis: #4f9ef8 !default;
+$info-bg-subtle: #edf5fe !default;
+$warning-text-emphasis: #f8c32e !default;
+$warning-bg-subtle: #fef9ea !default;
+$danger-text-emphasis: #d6293e !default;
+$danger-bg-subtle: #fbe9eb !default;
+
+@import 'bootstrap/scss/bootstrap';
