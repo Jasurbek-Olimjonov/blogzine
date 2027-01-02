@@ -67,6 +67,14 @@ const users = [
         username: 'judy',
         img: 'https://blogzine.webestica.com/assets/images/avatar/07.jpg',
     },
+    {
+        username: 'carolyn',
+        img: 'https://blogzine.webestica.com/assets/images/avatar/05.jpg',
+    },
+    {
+        username: 'billy',
+        img: 'https://blogzine.webestica.com/assets/images/avatar/09.jpg',
+    },
 ];
 
 const sponsoredSections = [
@@ -74,7 +82,7 @@ const sponsoredSections = [
         img: 'https://blogzine.webestica.com/assets/images/blog/4by3/01.jpg',
         type: {
             name: 'Lifestyle',
-            color: 'danger',
+            color: 'danger-subtle',
         },
         title: 'The pros and cons of business agency',
         username: 'samuel',
@@ -84,7 +92,7 @@ const sponsoredSections = [
         img: 'https://blogzine.webestica.com/assets/images/blog/4by3/04.jpg',
         type: {
             name: 'Technology',
-            color: 'warning',
+            color: 'warning-subtle',
         },
         title: 'Around the web: 20 fabulous infographics about business',
         username: 'jacqueline',
@@ -94,7 +102,7 @@ const sponsoredSections = [
         img: 'https://blogzine.webestica.com/assets/images/blog/4by3/02.jpg',
         type: {
             name: 'Sports',
-            color: 'info',
+            color: 'info-subtle',
         },
         title: "5 reasons why you shouldn't startup",
         username: 'dennis',
@@ -104,7 +112,7 @@ const sponsoredSections = [
         img: 'https://blogzine.webestica.com/assets/images/blog/4by3/05.jpg',
         type: {
             name: 'Marketing',
-            color: 'primary',
+            color: 'primary-subtle',
         },
         title: '7 common mistakes everyone makes while traveling',
         username: 'samuel',
@@ -114,7 +122,7 @@ const sponsoredSections = [
         img: 'https://blogzine.webestica.com/assets/images/blog/4by3/03.jpg',
         type: {
             name: 'Business',
-            color: 'success',
+            color: 'success-subtle',
         },
         title: 'Five unbelievable facts about money',
         username: 'bryan',
@@ -124,7 +132,7 @@ const sponsoredSections = [
         img: 'https://blogzine.webestica.com/assets/images/blog/4by3/06.jpg',
         type: {
             name: 'Photography',
-            color: 'danger',
+            color: 'danger-subtle',
         },
         title: '5 investment doubts you should clarify',
         username: 'judy',
@@ -138,7 +146,7 @@ const sportsSections = [
         title: '8 initial problem of startups and their solution',
         username: 'carolyn',
         date: 'Feb 28, 2022',
-        readTime: '6',
+        read: '6',
         type: {
             name: 'Travel',
             color: 'danger',
@@ -150,8 +158,8 @@ const sportsSections = [
         title: 'Business ideas that will boom in upcoming years',
         username: 'billy',
         date: 'Jul 19, 2022',
-        readTime: '2',
-        type: {
+        read: '2',
+        type: {         
             name: 'Technology',
             color: 'warning',
             text: 'dark',

@@ -47,7 +47,13 @@ const AnimatedText = memo(({hover, className = '', children}) => (
     <span className={`text-animate ${className} ${hover ? 'text-animate-hover' : ''}`}>{children}</span>
 ));
 
-const UserDirect = memo(({username, onHoverChange}) => {
+const AnimatedText2 = memo(() => {
+    return (
+        <div className="row "></div>
+    )
+})
+
+const UserDirect = memo(({username, className = '', onHoverChange}) => {
     const user = users.find((user) => user.username === username);
 
     if (!user) {
@@ -70,17 +76,17 @@ const UserDirect = memo(({username, onHoverChange}) => {
             className="d-flex align-items-center gap-3"
         >
             <img id="userImage" className="rounded-circle" src={user.img} alt="" />
-            <span className="text-secondary">
+            <span className={`${className}`}>
                 by <AnimatedText hover={isHover}>{name}</AnimatedText>
             </span>
         </a>
     );
 });
 
-const Author = memo(({each, onHoverChange}) => {
+const Author = memo(({each, className = '', onHoverChange}) => {
     return (
-        <span className="d-flex fw-medium align-items-center text-secondary gap-2">
-            <UserDirect username={each.username} onHoverChange={onHoverChange} />
+        <span className={`d-flex fw-medium align-items-center text-secondary gap-2 ${className}`}>
+            <UserDirect className={className} username={each.username} onHoverChange={onHoverChange} />
             <span>•</span>
             <span>{each.date}</span>
             {each.read && (
@@ -92,6 +98,17 @@ const Author = memo(({each, onHoverChange}) => {
         </span>
     );
 });
+
+const Badge = ({each, className = ''}) => {
+    const textColor = each.text || each.color.split('-')[0];
+
+    return (
+        <span className={`badge ${className} d-inline-flex align-items-center gap-2 rounded-1 bg-${each.color}`}>
+            <div className={`pointer rounded-circle bg-${textColor}`}></div>
+            <span className={`text-${textColor}`}>{each.name}</span>
+        </span>
+    );
+};
 
 const Posts = memo(({each}) => {
     const {isHover, onMouseEnter, onMouseLeave} = useHover();
@@ -109,29 +126,39 @@ const Posts = memo(({each}) => {
                     <img src={each.img} alt="" className="position-absolute w-100 position-absolute h-100 translate-middle-x start-50" />
                 </div>
             </div>
-            <div className="col-8 ps-0 my-flex-column gap-2">
-                <span className={`badge d-flex align-items-center gap-2 rounded-1 bg-${each.type.color}-subtle`}>
-                    <div className={`pointer rounded-circle bg-${each.type.color}`}></div>
-                    <span className={`text-${each.type.color}`}>{each.type.name}</span>
-                </span>
+            <div className="col-8 ps-0 flex-column gap-2">
+                <Badge each={each.type} />
                 <span>
                     <AnimatedText className="fw-bold lh-base fs-5" hover={isHover && !isUserDirectHovered}>
                         {each.title}
                     </AnimatedText>
                 </span>
-                <Author each={each} onHoverChange={setIsUserDirectHovered} />
+                <Author className="text-secondary" each={each} onHoverChange={setIsUserDirectHovered} />
             </div>
         </a>
     );
 });
 
-const Cards = memo(({each}) => {
+const Cards = memo(({each, isHover}) => {
+    const [isUserDirectHovered, setIsUserDirectHovered] = useState(false);
 
-    
     return (
-        <a className="">
-            <img src={each.img} className="position-absolute z-0 top-50 h-100 translate-middle card-images" alt="" />
-        </a>
+        <>
+            <img
+                src={each.img}
+                className={`position-absolute z-1 ${isHover ? 'hover-image' : 'default-image'} top-50 translate-middle object-fit-cover card-image`}
+                alt=""
+            />
+            <a className="text-reset z-3 w-100 mt-auto pb-4 d-flex flex-column justify-content-end gap-2 text-decoration-none">
+                <Badge each={each.type} />
+                <span>
+                    <AnimatedText hover={isHover && !isUserDirectHovered} className="text-light lh-sm mb-3 fs-1">
+                        {each.title}
+                    </AnimatedText>
+                </span>
+                <Author className="text-light" each={each} onHoverChange={setIsUserDirectHovered} />
+            </a>
+        </>
     );
 });
 

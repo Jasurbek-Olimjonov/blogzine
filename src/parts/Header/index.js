@@ -26,7 +26,7 @@ const Header = memo(() => {
     return (
         <div className={`${fixHeader ? 'sticky-top header-fixed shadow' : ''} bg-light`}>
             <header
-                className={`container-lg d-flex px-4 justify-content-between ${fixHeader ? 'py-2' : 'py-4'} align-items-center`}
+                className={`container-xxl d-flex px-5 justify-content-between ${fixHeader ? 'py-2' : 'py-4'} align-items-center`}
             >
                 <img src={logo} alt="logo" className={`${fixHeader ? 'img-fixed': ''}`} />
                 <ul className="d-flex align-items-center fw-medium list-unstyled gap-4">

@@ -21,9 +21,9 @@ a:not(.to-up):not(.footer-tag):not(.text-reset) {
     aspect-ratio: 4/3;
 }
 
-.my-flex-column {
+.flex-column {
     display: flex;
-    flex-direction: column;
+
     > * {
         width: fit-content;
     }
@@ -32,12 +32,4 @@ a:not(.to-up):not(.footer-tag):not(.text-reset) {
 .pointer {
     width: 0.5em;
     height: 0.5em;
-}
-
-.cards {
-    aspect-ratio: 4/3;
-
-    .card-images {
-        left: 65%;
-    }
 }
